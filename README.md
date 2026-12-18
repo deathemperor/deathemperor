@@ -1,4 +1,4 @@
-I'm CTO / COO and a software engineer at [Papaya](https://github.com/papaya-insurtech) in Saigon. We build insurance infrastructure: AI agents for claims, fraud detection and document extraction, plus the APIs, SDKs and cloud setup behind them.
+I'm the CTO and a software engineer at [Papaya](https://github.com/papaya-insurtech) in Saigon. We build insurance infrastructure: AI agents for claims, fraud detection and document extraction, plus the APIs, SDKs and cloud setup behind them.
 
 I also make [Infinitus](https://github.com/deathemperor/infinitus). It runs coding agents from your desktop, browser or phone, and shows the usage left on every Claude account you have so you can swap before you stall.
 
